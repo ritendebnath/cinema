@@ -118,7 +118,6 @@ footer{background:#0b0b0d;color:#d9dbe6}footer .in{display:grid;grid-template-co
 .one .top{display:block}.one h1{font-size:clamp(36px,5.4vw,60px)}.one .txt{font-size:18px}.one .txt h3{font:700 27px/1.1 Khand,sans-serif;margin-top:32px}.one .q h3{font:500 17px/1.4 Hind,sans-serif;margin:0 0 4px}.one .q p{font-size:32px}
 .alike{background:var(--soft)}.alike .six{grid-template-columns:repeat(6,minmax(0,1fr));margin-top:24px}
 .turn{display:flex;justify-content:space-between;gap:16px;margin-top:36px}.turn a{color:var(--link);font-weight:600;padding-block:10px}
-@media(max-width:600px){#d .top{grid-template-columns:104px minmax(0,1fr)}#d .top h2{font-size:27px;padding-right:40px}.pills button{white-space:nowrap;padding:3px 11px}}
 @media(max-width:760px){.one{grid-template-columns:minmax(0,1fr)}.one>.poster{position:relative;top:0;width:min(62vw,260px)}.alike .six{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 <main id="page" hidden></main>
@@ -128,11 +127,16 @@ footer{background:#0b0b0d;color:#d9dbe6}footer .in{display:grid;grid-template-co
 <div><h3>made by @ritendn</h3><p>for anyone in india who's thinking about starting something.</p><p><a href="https://ritendn.com">ritendn.com</a></p></div></div><div class="in" style="margin-top:24px"><div><a href="https://www.themoviedb.org/"><img src="/tmdb-logo.svg" alt="The Movie Database" width="160"></a><p>This product uses the TMDB API but is not endorsed or certified by TMDB.</p></div></div></footer>
 
 <style>
-dialog{width:min(860px,calc(100vw - 24px));max-height:calc(100dvh - 24px);border:1px solid var(--line);border-radius:20px;padding:0;background:var(--bg);color:var(--ink);overflow:auto}dialog::backdrop{background:rgb(4 6 30/.8)}
+dialog{width:min(1040px,calc(100vw - 24px));max-height:calc(100dvh - 24px);border:1px solid var(--line);border-radius:20px;padding:0;background:var(--bg);color:var(--ink);overflow:auto}dialog::backdrop{background:rgb(4 6 30/.8)}
 .x{position:sticky;top:12px;float:right;margin:12px 12px -56px 0;width:44px;height:44px;border:0;border-radius:50%;background:var(--ink);color:var(--bg);font-size:18px;z-index:2}
-#d{padding:clamp(18px,3.6vw,34px)}
+#d{padding:clamp(18px,2.4vw,28px);display:grid;grid-template:"p h" auto "p a" 1fr "t t" auto/132px minmax(0,1fr);column-gap:24px}
+#d>.poster{grid-area:p;border-radius:10px;align-self:start}#d>.hd{grid-area:h;padding-right:52px}#d>.acts{grid-area:a;margin-top:14px;align-content:end;gap:8px}#d>.txt{grid-area:t;border-top:1px solid var(--line);margin-top:18px}
+#d .hd h2{font-size:36px}#d .hd p{color:var(--dim);margin-top:4px}#d .hd p+p,#d .pills+p{margin-top:8px}#d .pills{margin-top:8px}#d .pills button{min-height:32px;padding:2px 13px}#d .acts .btn{padding:6px 15px;font-size:15px}
+#d .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px}#d .txt h3{margin:14px 0 2px}#d .txt p,#d .txt li{line-height:1.45}#d .txt li{padding-block:1px}#d .q{margin-top:16px;padding:10px 18px 13px}#d .q h3{margin:0}#d .q p{font-size:24px;max-width:none}
+@media(min-width:761px) and (max-height:700px){#d{padding-block:16px;grid-template-columns:112px minmax(0,1fr)}#d .hd h2{font-size:30px}#d>.acts{margin-top:8px}#d>.txt{margin-top:12px;font-size:15px}#d .txt h3{margin-top:9px;font-size:16px}#d .txt p,#d .txt li{line-height:1.38}#d .q{margin-top:10px;padding-block:6px 9px}#d .q p{font-size:21px}}
+@media(max-width:760px){#d{grid-template:"p h" auto "t t" auto "a a" auto/104px minmax(0,1fr);column-gap:16px}#d .hd h2{font-size:27px}#d>.hd{padding-right:40px}#d .two{grid-template-columns:minmax(0,1fr)}#d .pills button{white-space:nowrap}#d>.acts{margin-top:18px}}
 .top{display:grid;grid-template-columns:clamp(116px,24vw,190px) minmax(0,1fr);gap:clamp(16px,3vw,28px);align-items:start;padding-bottom:26px;border-bottom:1px solid var(--line)}
-.top .poster{border-radius:14px}.top h1,.top h2{font-size:clamp(30px,5vw,44px)}#d .top h2{padding-right:44px}.top p{color:var(--dim);margin-top:8px}
+.top .poster{border-radius:14px}.top h1,.top h2{font-size:clamp(30px,5vw,44px)}.top p{color:var(--dim);margin-top:8px}
 .pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.pills button{min-height:36px;padding:3px 14px;border:0;border-radius:18px;background:var(--soft);font-size:15px;font-weight:500}.pills button:hover{background:var(--blue);color:#fff}
 .txt h3{font:600 18px/1.4 Hind,sans-serif;margin:24px 0 6px}.txt p,.txt ul{max-width:66ch}.txt ul{margin:0;padding-left:24px}.txt li{padding:2px 0 2px 6px}.txt li::marker{color:var(--link)}
 .txt .q{background:var(--blue);color:#fff;border-radius:14px;padding:16px 20px 18px;margin-top:28px}.q h3{margin:0 0 4px;font-size:16px;font-weight:500}.q p{font:600 26px/1.15 Khand,sans-serif}
@@ -233,10 +237,10 @@ $('more').onclick=()=>{const n=shown;shown+=40;draw();$('grid').children[n]?.que
 const ART='https://claude.ai/artifact/9jiMN3E7crdhXLWxss9jms';
 const addr=id=>H?location.origin+url(id):ART+'#'+id;
 let cur=null,page=null;
-const head=(f,h)=>`<div><${h} id="dt">${esc(f.t)}</${h}><p>${yr(f)} · ${f.l} · ${f.f}</p><div class="pills">${f.g.slice(0,4).map(g=>`<button data-topic="${g}">${T[g]}</button>`).join('')}</div>${f.d?`<p>${f.d.includes('(creator')?'created by '+esc(f.d.replace(/ \(creators?\)/,'')):'directed by '+esc(f.d)}</p>`:''}</div>`;
-const words=f=>`<div class="txt"><h3>what is it about?</h3><p>${esc(f.c)}</p><h3>why should an entrepreneur watch it?</h3><p>${esc(f.w)}</p><h3>what will you learn?</h3><ul>${f.k2.map(k=>`<li>${esc(k)}</li>`).join('')}</ul><h3>best suited for</h3><p>${esc(f.b)}</p><div class="q"><h3>a question to think about after watching</h3><p>${esc(f.q||TOPIC_Q[f.g[0]])}</p></div></div>`;
+const head=(f,h)=>`<div class="hd"><${h} id="dt">${esc(f.t)}</${h}><p>${yr(f)} · ${f.l} · ${f.f}</p><div class="pills">${f.g.slice(0,4).map(g=>`<button data-topic="${g}">${T[g]}</button>`).join('')}</div>${f.d?`<p>${f.d.includes('(creator')?'created by '+esc(f.d.replace(/ \(creators?\)/,'')):'directed by '+esc(f.d)}</p>`:''}</div>`;
+const words=f=>`<div class="txt"><div class="two"><div><h3>what is it about?</h3><p>${esc(f.c)}</p><h3>why should an entrepreneur watch it?</h3><p>${esc(f.w)}</p></div><div><h3>what will you learn?</h3><ul>${f.k2.map(k=>`<li>${esc(k)}</li>`).join('')}</ul><h3>best suited for</h3><p>${esc(f.b)}</p></div></div><div class="q"><h3>a question to think about after watching</h3><p>${esc(f.q||TOPIC_Q[f.g[0]])}</p></div></div>`;
 const acts=(f,full)=>{const q=encodeURIComponent(f.t),sv=S.list.includes(f.id),sn=S.seen.includes(f.id);return `<div class="acts">${full?'':`<a class="btn fill" href="${url(f.id)}" data-full="${f.id}">open full page</a>`}<button class="btn ${full?'fill':''}" data-do="list" data-id="${f.id}">${sv?'✓ on my list':'add to my list'}</button><button class="btn" data-do="seen" data-id="${f.id}">${sn?'✓ watched':'mark as watched'}</button><a class="btn" target="_blank" rel="noopener" href="https://www.justwatch.com/in/search?q=${q}">where to watch</a><a class="btn" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent(f.t+' '+f.y+' '+f.l+' trailer')}">trailer</a><button class="btn" data-do="copy" data-id="${f.id}">copy link</button></div>`};
-const open=id=>{const f=by[id];if(!f)return;cur=id;$('d').innerHTML=`<div class="top">${art(f,'div')}${head(f,'h2')}</div>${words(f)}${acts(f)}`;
+const open=id=>{const f=by[id];if(!f)return;cur=id;$('d').innerHTML=art(f,'div')+head(f,'h2')+acts(f)+words(f);
  if(!$('dlg').open)$('dlg').showModal();$('dlg').scrollTop=0;history.replaceState(null,'',url(id))};
 const alike=f=>FILMS.filter(x=>x!=f).map(x=>[x,x.g.filter(g=>f.g.includes(g)).length*2-x.r+(x.l==f.l?.5:0)]).sort((a,b)=>b[1]-a[1]).slice(0,6).map(x=>x[0]);
 const show=id=>{const f=by[id];page=id;if($('dlg').open){cur=null;$('dlg').close()}
