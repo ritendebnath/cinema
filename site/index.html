@@ -78,7 +78,7 @@ button.poster{transition:transform .18s}button.poster:hover{transform:translateY
 
 <style>
 .lib{background:var(--soft)}
-.tools{display:grid;grid-template-columns:minmax(0,2.2fr) repeat(4,minmax(0,1fr));gap:10px;margin-top:26px}
+.tools{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(5,minmax(0,1fr));gap:10px;margin-top:26px}
 .tools label{font-size:14px;color:var(--dim)}.tools input,.tools select{display:block;width:100%;height:48px;margin-top:3px;padding:0 12px;border:1px solid var(--dim);border-radius:4px;background:var(--bg);color:var(--ink)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .chip{min-height:44px;padding:6px 14px;border:1px solid var(--dim);border-radius:4px;background:var(--bg);font-size:15px;white-space:nowrap}.chips .chip{flex:none}.chip small{font-size:13px;color:var(--dim);margin-left:5px}
@@ -91,13 +91,14 @@ button.poster{transition:transform .18s}button.poster:hover{transform:translateY
 .card .tags{font-size:13px;color:var(--link);margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .keep{position:absolute;right:6px;top:6px;width:38px;height:38px;border:0;border-radius:50%;background:rgb(11 11 13/.78);color:#fff;font-size:19px;line-height:1;z-index:1}.keep:hover,.keep[aria-pressed=true]{background:var(--blue)}
 .seen .poster{opacity:.45}.none{padding:40px 0;font-size:18px}.more{display:flex;justify-content:center;margin-top:36px}
-@media(max-width:900px){.tools{grid-template-columns:repeat(2,minmax(0,1fr))}.tools label:first-child{grid-column:1/-1}}
+@media(max-width:900px){.tools{grid-template-columns:repeat(2,minmax(0,1fr))}.tools label:first-child,.tools label:last-child{grid-column:1/-1}}
 @media(max-width:600px){.chips.t{flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px;margin-right:calc(-1*max(5vw,16px))}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}}
 </style>
 <section class="lib band" id="library"><div class="in"><h2>the whole library</h2><p class="lede">every movie and series we have, with the most useful ones first. tap a poster to read about it. choose more than one topic to narrow it down.</p>
 <div class="tools">
 <label for="q">search<input id="q" type="search" placeholder="a title, a person, an idea" autocomplete="off"></label>
 <label for="lang">language<select id="lang"></select></label>
+<label for="ott">watch on<select id="ott"></select></label>
 <label for="fmt">format<select id="fmt"><option value="">movies and series</option><option value="movie">movies</option><option value="series">series</option></select></label>
 <label for="rel">how close to work<select id="rel"></select></label>
 <label for="sort">sort by<select id="sort"><option value="r">most useful first</option><option value="new">newest first</option><option value="old">oldest first</option><option value="az">a to z</option></select></label>
@@ -113,6 +114,12 @@ footer{background:#0b0b0d;color:#d9dbe6}footer .in{display:grid;grid-template-co
 </style>
 <section class="soon band" id="coming"><div class="in"><h2>coming up</h2><p class="lede">not out yet as of december 2026. dates move, so check again closer to the day.</p><ul id="up"></ul></div></section>
 <style>
+.ott{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px;font-size:15px}.ott span{color:var(--dim);margin-right:2px}
+.ott a{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:3px 12px 3px 4px;border-radius:9px;background:var(--soft);text-decoration:none;font-weight:500}.ott a:hover{background:var(--blue);color:#fff}
+.ott img{width:28px;height:28px;border-radius:6px;display:block}.ott .find{padding-left:12px}
+#d .ott{margin-top:9px}.src{font-size:14px;color:var(--dim);margin-top:10px!important}
+</style>
+<style>
 #page{min-height:80vh}#page .bar{background:#0026f5;color:#fff;padding:0 max(5vw,16px)}#page .bar div{max-width:1240px;margin:auto;display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;padding-block:10px}
 #page .bar a{text-decoration:none;font-weight:500;padding-block:9px}#page .bar a:hover{text-decoration:underline}#page .bar a:first-child{font:700 24px/1 Khand,sans-serif;margin-right:auto}
 .one{display:grid;grid-template-columns:minmax(220px,4fr) minmax(0,8fr);gap:clamp(28px,5vw,72px);align-items:start}.one>.poster{border-radius:14px;position:sticky;top:24px}
@@ -124,7 +131,7 @@ footer{background:#0b0b0d;color:#d9dbe6}footer .in{display:grid;grid-template-co
 <main id="page" hidden></main>
 
 <footer class="band"><div class="in"><div><h3>how this list was made</h3><p>titles were collected by hand and from published lists for founders. not everything here is about business. "core business" means the work is the story. "loosely linked" means there's one small thing in it for you, or it's just a good film.</p></div>
-<div><h3>before you press play</h3><p>what you'll learn from a film is an opinion, not a fact. films change real stories to make them work on screen.</p><p>streaming homes change often, so every title has a link that searches for where it's playing in india today.</p></div>
+<div><h3>before you press play</h3><p>what you'll learn from a film is an opinion, not a fact. films change real stories to make them work on screen.</p><p>streaming homes change often. where to watch is for india, and the data comes from justwatch, via tmdb.</p></div>
 <div><h3>made by @ritendn</h3><p>for anyone in india who's thinking about starting something.</p><p><a href="https://ritendn.com">ritendn.com</a></p></div></div><div class="in" style="margin-top:24px"><div><a href="https://www.themoviedb.org/"><img src="/tmdb-logo.svg" alt="The Movie Database" width="160"></a><p>This product uses the TMDB API but is not endorsed or certified by TMDB.</p></div></div></footer>
 
 <style>
@@ -146,6 +153,7 @@ dialog{width:min(1040px,calc(100vw - 24px));max-height:calc(100dvh - 24px);borde
 <dialog id="dlg" aria-labelledby="dt"><button id="x" class="x" aria-label="close">✕</button><div id="d"></div></dialog>
 
 <script src="films.js"></script>
+<script src="watch.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -190,7 +198,7 @@ const hash=s=>[...s].reduce((a,c)=>(a*31+c.charCodeAt(0))>>>0,7);
 const art=(f,tag='button')=>{const h=hash(f.id),L=f.t.length,v=h%3,box=['0 0 200 200','14 6 172 194','-14 -16 228 216'][v];
  return `<${tag} class="poster p${(f.n+(f.n>>2))%4} ${L>26?'l':L>15?'m':''}" ${tag=='button'?`data-open="${f.id}" aria-label="${esc(f.t)}, ${f.y}"`:''}>${f.p?`<img src="${esc(f.p)}" alt="${esc(f.t)} poster" loading="lazy">`:`<svg viewBox="${box}" aria-hidden="true">${A[f.m]}</svg><b>${esc(f.t)}</b>`}</${tag}>`};
 const yr=f=>f.y+(f.y2?' to '+f.y2:'');
-let S={list:[],seen:[]},V={q:'',lang:'',fmt:'',rel:'',sort:'r',g:[],mine:false,unseen:false},shown=42;
+let S={list:[],seen:[]},V={q:'',lang:'',ott:'',fmt:'',rel:'',sort:'r',g:[],mine:false,unseen:false},shown=42;
 try{Object.assign(S,JSON.parse(localStorage.woc||'{}'));Object.assign(V,JSON.parse(sessionStorage.wocv||'{}'));if(V.fmt=='film')V.fmt=''}catch{}
 const save=()=>{try{localStorage.woc=JSON.stringify(S);sessionStorage.wocv=JSON.stringify(V)}catch{}};
 const flip=(a,x)=>a.includes(x)?a.splice(a.indexOf(x),1):a.push(x);
@@ -211,11 +219,12 @@ $('mot').onkeydown=e=>{const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1
 
 const cnt=(k,v)=>FILMS.filter(f=>f[k]==v).length;
 $('lang').innerHTML='<option value="">all languages</option>'+[...new Set(FILMS.map(f=>f.l))].sort((a,b)=>cnt('l',b)-cnt('l',a)).map(l=>`<option value="${l}">${l} (${cnt('l',l)})</option>`).join('');
+{const c={};for(const f of FILMS)for(const n of WATCH[f.id]||[])c[n]=(c[n]||0)+1;$('ott').innerHTML='<option value="">any service</option>'+Object.keys(c).filter(n=>c[n]>4&&!/^rent/.test(n)).sort((a,b)=>c[b]-c[a]).map(n=>`<option value="${n}">${n} (${c[n]})</option>`).join('')}
 $('rel').innerHTML='<option value="">everything</option>'+Object.entries(R).map(([k,v])=>`<option value="${k}">${v} (${cnt('r',k)})</option>`).join('');
 const hay=new Map(FILMS.map(f=>[f,[f.t,f.y,f.l,f.f,f.c,f.w,f.k,f.d,...f.k2,...f.g.map(g=>T[g])].join(' ').toLowerCase()]));
-const pass=(f,skip)=>(!V.q||V.q.toLowerCase().split(/\s+/).every(w=>hay.get(f).includes(w)))&&(!V.lang||f.l==V.lang)&&(!V.fmt||f.f==V.fmt)&&(!V.rel||f.r==V.rel)&&V.g.every(g=>f.g.includes(g))&&(!V.mine||S.list.includes(f.id))&&(!V.unseen||!S.seen.includes(f.id));
+const pass=(f,skip)=>(!V.q||V.q.toLowerCase().split(/\s+/).every(w=>hay.get(f).includes(w)))&&(!V.lang||f.l==V.lang)&&(!V.fmt||f.f==V.fmt)&&(!V.ott||(WATCH[f.id]||[]).includes(V.ott))&&(!V.rel||f.r==V.rel)&&V.g.every(g=>f.g.includes(g))&&(!V.mine||S.list.includes(f.id))&&(!V.unseen||!S.seen.includes(f.id));
 const draw=()=>{
- for(const i of['q','lang','fmt','rel','sort'])if($(i).value!==V[i])$(i).value=V[i];
+ for(const i of['q','lang','ott','fmt','rel','sort'])if($(i).value!==V[i])$(i).value=V[i];
  const L=FILMS.filter(f=>pass(f)),o={r:(a,b)=>a.n-b.n,new:(a,b)=>b.y-a.y||a.n-b.n,old:(a,b)=>a.y-b.y||a.n-b.n,az:(a,b)=>a.t.localeCompare(b.t)}[V.sort];L.sort(o);
  const x=$('chips').scrollLeft,ac=document.activeElement?.dataset?.g;
  $('chips').innerHTML=Object.entries(T).map(([k,v])=>{const on=V.g.includes(k),m=L.filter(f=>f.g.includes(k)).length;return on||m?`<button class="chip" data-g="${k}" aria-pressed="${on}">${v}<small>${m}</small></button>`:''}).join('');
@@ -227,20 +236,24 @@ const draw=()=>{
  $('more').hidden=L.length<=shown;$('more').textContent=`show ${Math.min(42,L.length-shown)} more`;save()};
 const set=o=>{Object.assign(V,o);shown=42;draw()};
 $('q').oninput=e=>set({q:e.target.value.trim()?e.target.value:''});
-for(const i of['lang','fmt','rel','sort'])$(i).onchange=e=>set({[i]:e.target.value});
+for(const i of['lang','ott','fmt','rel','sort'])$(i).onchange=e=>set({[i]:e.target.value});
 $('chips').onclick=e=>{const b=e.target.closest('[data-g]');if(b){flip(V.g,b.dataset.g);set({})}};
 $('mine').onclick=()=>set({mine:!V.mine});$('unseen').onclick=()=>set({unseen:!V.unseen});
-$('clear').onclick=()=>set({q:'',lang:'',fmt:'',rel:'',sort:'r',g:[],mine:false,unseen:false});
-$('navlist').onclick=()=>set({q:'',lang:'',fmt:'',rel:'',g:[],unseen:false,mine:true});
+$('clear').onclick=()=>set({q:'',lang:'',ott:'',fmt:'',rel:'',sort:'r',g:[],mine:false,unseen:false});
+$('navlist').onclick=()=>set({q:'',lang:'',ott:'',fmt:'',rel:'',g:[],unseen:false,mine:true});
 $('more').onclick=()=>{const n=shown;shown+=42;draw();$('grid').children[n]?.querySelector('button').focus({preventScroll:true})};
 
 /* one title: the modal and the full page share the same words */
 const ART='https://claude.ai/artifact/9jiMN3E7crdhXLWxss9jms';
 const addr=id=>H?location.origin+url(id):ART+'#'+id;
 let cur=null,page=null;
-const head=(f,h)=>`<div class="hd"><${h} id="dt">${esc(f.t)}</${h}><p>${yr(f)} · ${f.l} · ${f.f}</p><div class="pills">${f.g.slice(0,4).map(g=>`<button data-topic="${g}">${T[g]}</button>`).join('')}</div>${f.d?`<p>${f.d.includes('(creator')?'created by '+esc(f.d.replace(/ \(creators?\)/,'')):'directed by '+esc(f.d)}</p>`:''}</div>`;
+const by_=f=>f.d.includes('(creator')?'created by '+esc(f.d.replace(/ \(creators?\)/,'')):'directed by '+esc(f.d);
+const OTT=f=>WATCH[f.id],day_=new Date(WATCH_DAY+'T00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'}).toLowerCase();
+const ask_=f=>encodeURIComponent(f.t.replace(/[:!?,.]/g,' ').replace(/\s+/g,' ').trim()).replace(/%20/g,'+');
+const ott=f=>`<div class="ott">${OTT(f)?`<span>watch on</span>${OTT(f).map(n=>`<a target="_blank" rel="nofollow noopener" href="${esc(SERVICES[n].link)}${ask_(f)}"><img src="https://image.tmdb.org/t/p/w92${esc(SERVICES[n].logo)}" alt="" width="28" height="28">${esc(n)}</a>`).join('')}`:`<span>we couldn't find it streaming in india.</span><a class="find" target="_blank" rel="nofollow noopener" href="https://www.google.com/search?q=watch+${ask_(f)}+${f.y}+online">search the web</a>`}</div>`;
+const head=(f,h)=>`<div class="hd"><${h} id="dt">${esc(f.t)}</${h}><p>${yr(f)} · ${f.l} · ${f.f}${h=='h2'&&f.d?' · '+by_(f):''}</p><div class="pills">${f.g.slice(0,4).map(g=>`<button data-topic="${g}">${T[g]}</button>`).join('')}</div>${h=='h1'&&f.d?`<p>${by_(f)}</p>`:''}${ott(f)}${h=='h1'&&OTT(f)?`<p class="src">in india, checked on ${day_}. it changes often. source: justwatch, via tmdb.</p>`:''}</div>`;
 const words=f=>`<div class="txt"><div class="two"><div><h3>what is it about?</h3><p>${esc(f.c)}</p><h3>why should an entrepreneur watch it?</h3><p>${esc(f.w)}</p></div><div><h3>what will you learn?</h3><ul>${f.k2.map(k=>`<li>${esc(k)}</li>`).join('')}</ul><h3>best suited for</h3><p>${esc(f.b)}</p></div></div><div class="q"><h3>a question to think about after watching</h3><p>${esc(f.q||TOPIC_Q[f.g[0]])}</p></div></div>`;
-const acts=(f,full)=>{const q=encodeURIComponent(f.t),sv=S.list.includes(f.id),sn=S.seen.includes(f.id);return `<div class="acts">${full?'':`<a class="btn fill" href="${url(f.id)}" data-full="${f.id}">open full page</a>`}<button class="btn ${full?'fill':''}" data-do="list" data-id="${f.id}">${sv?'✓ on my list':'add to my list'}</button><button class="btn" data-do="seen" data-id="${f.id}">${sn?'✓ watched':'mark as watched'}</button><a class="btn" target="_blank" rel="noopener" href="https://www.justwatch.com/in/search?q=${q}">where to watch</a><a class="btn" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent(f.t+' '+f.y+' '+f.l+' trailer')}">trailer</a><button class="btn" data-do="copy" data-id="${f.id}">copy link</button></div>`};
+const acts=(f,full)=>{const sv=S.list.includes(f.id),sn=S.seen.includes(f.id);return `<div class="acts">${full?'':`<a class="btn fill" href="${url(f.id)}" data-full="${f.id}">open full page</a>`}<button class="btn ${full?'fill':''}" data-do="list" data-id="${f.id}">${sv?'✓ on my list':'add to my list'}</button><button class="btn" data-do="seen" data-id="${f.id}">${sn?'✓ watched':'mark as watched'}</button><a class="btn" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent(f.t+' '+f.y+' '+f.l+' trailer')}">trailer</a><button class="btn" data-do="copy" data-id="${f.id}">copy link</button></div>`};
 const open=id=>{const f=by[id];if(!f)return;cur=id;$('d').innerHTML=art(f,'div')+head(f,'h2')+acts(f)+words(f);
  if(!$('dlg').open)$('dlg').showModal();$('dlg').scrollTop=0;history.replaceState(null,'',url(id))};
 const alike=f=>FILMS.filter(x=>x!=f).map(x=>[x,x.g.filter(g=>f.g.includes(g)).length*2-x.r+(x.l==f.l?.5:0)]).sort((a,b)=>b[1]-a[1]).slice(0,6).map(x=>x[0]);
@@ -253,7 +266,7 @@ const show=id=>{const f=by[id];page=id;if($('dlg').open){cur=null;$('dlg').close
 const home=()=>{if(!page)return;page=null;$('page').hidden=true;$('page').innerHTML='';document.body.classList.remove('solo');document.title='World of cinema for founders'};
 const go=h=>{home();if($('dlg').open){cur=null;$('dlg').close()}history.replaceState(null,'',url(h));(h=='top'?document.body:$(h)).scrollIntoView({behavior:'instant'})};
 document.addEventListener('click',async e=>{const t=e.target,n=t.closest('[data-topic]'),w=t.closest('[data-full]'),b=t.closest('[data-do]');
- if(n){set({q:'',lang:'',fmt:'',rel:'',mine:false,unseen:false,g:[n.dataset.topic]});go('library')}
+ if(n){set({q:'',lang:'',ott:'',fmt:'',rel:'',mine:false,unseen:false,g:[n.dataset.topic]});go('library')}
  if(w&&!H&&!e.metaKey&&!e.ctrlKey){e.preventDefault();show(w.dataset.full)}
  if(b){const id=b.dataset.id,k=b.dataset.do;if(k=='copy'){try{await navigator.clipboard.writeText(addr(id));b.textContent='✓ link copied'}catch{b.outerHTML=`<input readonly aria-label="link" style="flex:1 1 260px;min-height:44px;padding:0 12px" value="${esc(addr(id))}">`}}
   else{flip(S[k],id);draw();const on=S[k].includes(id);b.textContent=k=='list'?(on?'✓ on my list':'add to my list'):on?'✓ watched':'mark as watched'}}});
