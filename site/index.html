@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>World of cinema for founders</title>
-<meta name="claude:search" content="A film library for aspiring founders and professionals in India. Browse 242 Indian films and series as illustrated posters, filter by topic, language and format, open any poster for its story, why to watch, what you will learn, who it suits and a question to think about, read each title on its own page, and keep a watchlist. Blue, black and white cinema hall look. Also known as a founder watchlist, movie directory or startup movies list.">
-<meta name="description" content="242 indian films and series for aspiring founders and professionals, sorted by what you want to learn.">
+<meta name="claude:search" content="A film library for aspiring founders and professionals in India. Browse 167 Indian films and series as illustrated posters, filter by topic, language and format, open any poster for its story, why to watch, what you will learn, who it suits and a question to think about, read each title on its own page, and keep a watchlist. Blue, black and white cinema hall look. Also known as a founder watchlist, movie directory or startup movies list.">
+<meta name="description" content="167 indian films and series for aspiring founders and professionals, sorted by what you want to learn.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600&family=Khand:wght@500;600;700&display=swap">
@@ -50,7 +50,7 @@ button.poster{transition:transform .18s}button.poster:hover{transform:translateY
 <div class="screen">
 <h1>The World of Cinema for Aspiring Founders and Professionals in India</h1>
 <p>An initiative to inspire the generation in the Indian growth story.</p>
-<div class="cta"><a class="btn fill" href="#library">browse all <span id="n0">&nbsp;242&nbsp;</span> titles</a><button class="btn" id="lucky">pick one for tonight</button></div>
+<div class="cta"><a class="btn fill" href="#library">browse all <span id="n0">&nbsp;167&nbsp;</span> titles</a><button class="btn" id="lucky">pick one for tonight</button></div>
 <svg viewBox="0 0 940 190" aria-hidden="true"><circle cx="690" cy="112" r="66" fill="#0026f5"/><path fill="#b9c5ff" d="M0 190v-62h46V96h38v32h30V80h52v48h40v-26h34v88zM560 190v-50h36v-34h44v34h30V92h48v98zM800 190v-74h40V88h34v28h66v74z"/><path stroke="#0b0b0d" stroke-width="7" fill="none" d="M0 168h940"/><path stroke="#0b0b0d" stroke-width="2.5" fill="none" d="M380 40 230 168M380 58 266 168M380 76 302 168M380 94 336 168M380 40 530 168M380 58 494 168M380 76 458 168M380 94 424 168"/><path fill="#0b0b0d" d="M374 26h12l10 164h-32zM620 168V70h6v98zM596 74l27-22 84 22v5H596zM698 79h3v26h-3z"/><path fill="#0026f5" d="M690 104h19v14h-19zM60 146h64v-20h17l15 20v16H60z"/><g fill="#0b0b0d"><circle cx="78" cy="162" r="8"/><circle cx="138" cy="162" r="8"/><path d="M796 168v-34q0-22 22-22t22 22v34h-8v-26h-28v26zM0 171h940v19H0z"/></g><path fill="#fff" d="m480 28 20-18 14 22-20 16z"/><path fill="#0026f5" d="m820 26 20 14-14 22-20-14z"/><path stroke="#0026f5" stroke-width="2" fill="none" d="M826 62q-14 26-44 34"/></svg>
 </div>
 <svg class="crowd" viewBox="0 0 1200 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true" id="crowd"></svg>
@@ -130,7 +130,7 @@ footer{background:#0b0b0d;color:#d9dbe6}footer .in{display:grid;grid-template-co
 </style>
 <main id="page" hidden></main>
 
-<footer class="band"><div class="in"><div><h3>how this list was made</h3><p>titles were collected by hand and from published lists for founders. not everything here is about business. "core business" means the work is the story. "loosely linked" means there's one small thing in it for you, or it's just a good film.</p></div>
+<footer class="band"><div class="in"><div><h3>how this list was made</h3><p>titles were collected by hand and from published lists for founders. comedies and family films with nothing to say about work were left out. "core business" means the work is the story. "mindset" means it's about the drive you need, like training, leading or starting again.</p></div>
 <div><h3>before you press play</h3><p>what you'll learn from a film is an opinion, not a fact. films change real stories to make them work on screen.</p><p>streaming homes change often. where to watch is for india, and the data comes from justwatch, via tmdb.</p></div>
 <div><h3>made by @ritendn</h3><p>for anyone in india who's thinking about starting something.</p><p><a href="https://ritendn.com">ritendn.com</a></p></div></div><div class="in" style="margin-top:24px"><div><a href="https://www.themoviedb.org/"><img src="/tmdb-logo.svg" alt="The Movie Database" width="160"></a><p>This product uses the TMDB API but is not endorsed or certified by TMDB.</p></div></div></footer>
 
@@ -158,7 +158,7 @@ dialog{width:min(1040px,calc(100vw - 24px));max-height:calc(100dvh - 24px);borde
 {
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const T={start:'starting up',cofounder:'co-founders',sales:'sales',brand:'marketing and brand',psych:'customer psychology',innovate:'innovation',tech:'technology',lead:'leadership and teams',money:'money and finance',small:'small business',ops:'operations',creative:'creative careers',women:'women and work',family:'family business',impact:'social impact',ethics:'ethics and fraud',rules:'red tape',work:'corporate life',reinvent:'career change',grit:'resilience',rest:'life outside work'};
-const R={1:'core business',2:'work and money',3:'mindset',4:'loosely linked'};
+const R={1:'core business',2:'work and money',3:'mindset'};
 /* poster drawings, 200 x 200, colours --f (main) --s (second) --p (ground) */
 const A={
 start:'<path class="s" d="M0 200q100-90 200 0z"/><path class="f" d="M96 200V96h8v104z"/><path class="f" d="M100 122q-58 4-62-50 58-4 62 50zM102 98q-2-52 56-60 6 58-56 60z"/>',
@@ -200,6 +200,7 @@ const art=(f,tag='button')=>{const h=hash(f.id),L=f.t.length,v=h%3,box=['0 0 200
 const yr=f=>f.y+(f.y2?' to '+f.y2:'');
 let S={list:[],seen:[]},V={q:'',lang:'',ott:'',fmt:'',rel:'',sort:'r',g:[],mine:false,unseen:false},shown=42;
 try{Object.assign(S,JSON.parse(localStorage.woc||'{}'));Object.assign(V,JSON.parse(sessionStorage.wocv||'{}'));if(V.fmt=='film')V.fmt=''}catch{}
+for(const k of['list','seen'])S[k]=S[k].filter(i=>by[i]);if(V.rel=='4')V.rel='';
 const save=()=>{try{localStorage.woc=JSON.stringify(S);sessionStorage.wocv=JSON.stringify(V)}catch{}};
 const flip=(a,x)=>a.includes(x)?a.splice(a.indexOf(x),1):a.push(x);
 const keep=f=>`<button class="keep" data-keep="${f.id}" aria-pressed="${S.list.includes(f.id)}" aria-label="save ${esc(f.t)} to my list" title="my list">${S.list.includes(f.id)?'✓':'+'}</button>`;
