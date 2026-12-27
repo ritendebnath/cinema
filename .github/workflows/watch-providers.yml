@@ -1,0 +1,28 @@
+name: Update where to watch
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/watch-providers.yml
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Look up streaming services in India
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: node scripts/watch-providers.mjs
+      - name: Save
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add site/watch.js
+          git diff --cached --quiet || git commit -m 'Update where to watch'
+          git pull --rebase origin main
+          git push origin HEAD:main
