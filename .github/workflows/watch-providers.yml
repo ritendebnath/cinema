@@ -1,9 +1,10 @@
-name: Update where to watch
+name: Update posters and where to watch
 on:
   workflow_dispatch:
   push:
     paths:
       - .github/workflows/watch-providers.yml
+      - site/films.js
 permissions:
   contents: write
 jobs:
@@ -14,7 +15,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Look up streaming services in India
+      - name: Look up posters and streaming services in India
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: node scripts/watch-providers.mjs
@@ -22,7 +23,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add site/watch.js
-          git diff --cached --quiet || git commit -m 'Update where to watch'
+          git add site/watch.js site/films.js
+          git diff --cached --quiet || git commit -m 'Update posters and where to watch'
           git pull --rebase origin main
           git push origin HEAD:main
