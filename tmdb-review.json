@@ -1,0 +1,584 @@
+[
+  {
+    "id": "mahanagar",
+    "title": "mahanagar",
+    "year": 1963,
+    "language": "bengali",
+    "format": "movie",
+    "candidates": [
+      {
+        "title": "One Night In Kathmandu",
+        "original": "Mahanagar",
+        "year": 2021,
+        "language": "ne",
+        "tmdb_id": 760935,
+        "poster_path": "/o0eHdSYWcVeNWGVAhUMIXalqmhS.jpg",
+        "score": 10
+      },
+      {
+        "title": "The Big City",
+        "original": "মহানগর",
+        "year": 1963,
+        "language": "bn",
+        "tmdb_id": 60567,
+        "poster_path": "/hPDMRWqb5WzXKa4qJCgcnvxAkO6.jpg",
+        "score": 8
+      },
+      {
+        "title": "Mahanagar@Kolkata",
+        "original": "Mahanagar@Kolkata",
+        "year": 2010,
+        "language": "bn",
+        "tmdb_id": 401100,
+        "poster_path": "/eSqrISZFpYoxTK56RAttlouQouh.jpg",
+        "score": 3
+      },
+      {
+        "title": "Mahanagari Theke Dure",
+        "original": "মহানগরী থেকে দূরে",
+        "year": 2023,
+        "language": "bn",
+        "tmdb_id": 1150069,
+        "poster_path": "/iA60L7hIhHhs7Fn7X90ulAutwij.jpg",
+        "score": 3
+      }
+    ]
+  },
+  {
+    "id": "jana-aranya",
+    "title": "jana aranya",
+    "year": 1976,
+    "language": "bengali",
+    "format": "movie",
+    "candidates": [
+      {
+        "title": "The Middleman",
+        "original": "জনঅরণ্য",
+        "year": 1976,
+        "language": "bn",
+        "tmdb_id": 122445,
+        "poster_path": "/exqbhBMPDvNWBw167qfzRoPeIZb.jpg",
+        "score": 8
+      }
+    ]
+  },
+  {
+    "id": "seemabaddha",
+    "title": "seemabaddha",
+    "year": 1971,
+    "language": "bengali",
+    "format": "movie",
+    "candidates": [
+      {
+        "title": "Company Limited",
+        "original": "সীমাবদ্ধ",
+        "year": 1971,
+        "language": "bn",
+        "tmdb_id": 45940,
+        "poster_path": "/yNqM9ullGvDACmGdaRs5tfd4fgJ.jpg",
+        "score": 8
+      }
+    ]
+  },
+  {
+    "id": "jacobinte-swargarajyam",
+    "title": "jacobinte swargarajyam",
+    "year": 2016,
+    "language": "malayalam",
+    "format": "movie",
+    "candidates": [
+      {
+        "title": "Jacob's Kingdom of Heaven",
+        "original": "ജേക്കബിന്‍റെ സ്വർഗ്ഗരാജ്യം",
+        "year": 2016,
+        "language": "ml",
+        "tmdb_id": 388088,
+        "poster_path": "/rfhsXI0ZhcfbHBxarv620rvtn1x.jpg",
+        "score": 8
+      }
+    ]
+  },
+  {
+    "id": "mithunam",
+    "title": "mithunam",
+    "year": 1993,
+    "language": "malayalam",
+    "format": "movie",
+    "candidates": [
+      {
+        "title": "Mithunam",
+        "original": "మిధునం",
+        "year": 2012,
+        "language": "te",
+        "tmdb_id": 207920,
+        "poster_path": "/e8xk1cvoWvw2H4MKEJ6DKqStZWU.jpg",
+        "score": 10
+      },
+      {
+        "title": "Midhunam",
+        "original": "മിഥുനം",
+        "year": 1993,
+        "language": "ml",
+        "tmdb_id": 280271,
+        "poster_path": "/jEJjl28AMWME6Yazk5ZUkzXYz6U.jpg",
+        "score": 8
+      }
+    ]
+  },
+  {
+    "id": "bhooter-bhobishyot",
+    "title": "bhooter bhobishyot",
+    "year": 2012,
+    "language": "bengali",
+    "format": "movie",
+    "candidates": [
+      {
+        "title": "Bhooter Bhabishyat",
+        "original": "ভূতের ভবিষ্যৎ",
+        "year": 2012,
+        "language": "bn",
+        "tmdb_id": 126063,
+        "poster_path": "/wDlRYYrW091vaQakFwba9lcCmMI.jpg",
+        "score": 8
+      }
+    ]
+  },
+  {
+    "id": "chal-jeevi-laiye",
+    "title": "chal jeevi laiye!",
+    "year": 2019,
+    "language": "gujarati",
+    "format": "movie",
+    "candidates": []
+  },
+  {
+    "id": "home",
+    "title": "home",
+    "year": 2021,
+    "language": "malayalam",
+    "format": "movie",
+    "candidates": [
+      {
+        "title": "Home",
+        "original": "Home",
+        "year": 2015,
+        "language": "en",
+        "tmdb_id": 228161,
+        "poster_path": "/usFenYnk6mr8C62dB1MoAfSWMGR.jpg",
+        "score": 10
+      },
+      {
+        "title": "Home",
+        "original": "Home",
+        "year": 2009,
+        "language": "fr",
+        "tmdb_id": 62320,
+        "poster_path": "/2Ph0vzTiORSSlYjsXLFM1OZHkI8.jpg",
+        "score": 10
+      },
+      {
+        "title": "Home",
+        "original": "Home",
+        "year": 2016,
+        "language": "nl",
+        "tmdb_id": 411037,
+        "poster_path": "/ngH0tom6WGO0LgDX7gpFzaMWf21.jpg",
+        "score": 10
+      },
+      {
+        "title": "Home",
+        "original": "Home",
+        "year": 2008,
+        "language": "fr",
+        "tmdb_id": 61222,
+        "poster_path": "/4Jq1IA3Z9NqlikWqBy7pgHiZyeJ.jpg",
+        "score": 10
+      }
+    ]
+  },
+  {
+    "id": "nayak",
+    "title": "nayak",
+    "year": 1966,
+    "language": "bengali",
+    "format": "movie",
+    "candidates": [
+      {
+        "title": "Nayak",
+        "original": "নায়ক",
+        "year": 2001,
+        "language": "as",
+        "tmdb_id": 740851,
+        "poster_path": "/pJmyubDPcMyBtGoYXeahelWWqNb.jpg",
+        "score": 10
+      },
+      {
+        "title": "Nayak",
+        "original": "नायक",
+        "year": 1999,
+        "language": "ne",
+        "tmdb_id": 1768950,
+        "poster_path": "/c4dw2ya9kSbkNcJaXypm1qiLFRw.jpg",
+        "score": 10
+      },
+      {
+        "title": "The Hero",
+        "original": "নায়ক",
+        "year": 1966,
+        "language": "bn",
+        "tmdb_id": 112999,
+        "poster_path": "/fXWxCRJwmw3NQYRpQHvwsrzaqfU.jpg",
+        "score": 8
+      },
+      {
+        "title": "Kalankita Nayak",
+        "original": "কলঙ্কিত নায়ক",
+        "year": 1970,
+        "language": "bn",
+        "tmdb_id": 631682,
+        "poster_path": "/fho870kqsSbDmTmu2tnYJhjewUS.jpg",
+        "score": 3
+      }
+    ]
+  },
+  {
+    "id": "pratidwandi",
+    "title": "pratidwandi",
+    "year": 1970,
+    "language": "bengali",
+    "format": "movie",
+    "candidates": [
+      {
+        "title": "Pratidwandi",
+        "original": "Pratidwandi",
+        "year": 2021,
+        "language": "bn",
+        "tmdb_id": 719530,
+        "poster_path": "/2whayBsyqKO8jKOyFhvXQW9boM8.jpg",
+        "score": 13
+      },
+      {
+        "title": "Pratidwandi",
+        "original": "প্রতিদ্বন্দ্বী",
+        "year": 2010,
+        "language": "bn",
+        "tmdb_id": 1021332,
+        "poster_path": "/m0JAULH4cMpvbKFlDZv6rAHRsuJ.jpg",
+        "score": 13
+      },
+      {
+        "title": "The Adversary",
+        "original": "প্রতি দ্বন্দ্বী",
+        "year": 1970,
+        "language": "bn",
+        "tmdb_id": 42498,
+        "poster_path": "/7Qr7nYkP4liin4mFa2T5rQwfIcu.jpg",
+        "score": 8
+      }
+    ]
+  },
+  {
+    "id": "s-o-satyamurthy",
+    "title": "s/o satyamurthy",
+    "year": 2015,
+    "language": "telugu",
+    "format": "movie",
+    "candidates": [
+      {
+        "title": "Son of Satyamurthy",
+        "original": "సన్నాఫ్ సత్యమూర్తి",
+        "year": 2015,
+        "language": "te",
+        "tmdb_id": 333876,
+        "poster_path": "/imy349BY9TwqCmV5i4HemRBfO1y.jpg",
+        "score": 8
+      }
+    ]
+  },
+  {
+    "id": "sarkari-hi-pra-shaale-kasaragodu",
+    "title": "sarkari hi. pra. shaale, kasaragodu",
+    "year": 2018,
+    "language": "kannada",
+    "format": "movie",
+    "candidates": []
+  },
+  {
+    "id": "the-railway-men",
+    "title": "the railway men",
+    "year": 2023,
+    "language": "hindi",
+    "format": "tv",
+    "candidates": [
+      {
+        "title": "The Railway Men - The Untold Story of Bhopal 1984",
+        "original": "द रेलवे मेन - भोपाल की अनकही कहानी 1984",
+        "year": 2023,
+        "language": "hi",
+        "tmdb_id": 213895,
+        "poster_path": "/kOYlMHtNSqnf1FgsoK1JJypfkrY.jpg",
+        "score": 8
+      }
+    ]
+  },
+  {
+    "id": "velaiilla-pattadhari",
+    "title": "velaiilla pattadhari",
+    "year": 2014,
+    "language": "tamil",
+    "format": "movie",
+    "candidates": [
+      {
+        "title": "Velaiyilla Pattathari",
+        "original": "வேலையில்லா பட்டதாரி",
+        "year": 2014,
+        "language": "ta",
+        "tmdb_id": 262970,
+        "poster_path": "/fQ8JzXRf68xlzyquLn7TEe3S2Nh.jpg",
+        "score": 8
+      },
+      {
+        "title": "Velaiyilla Pattathari 2",
+        "original": "வேலையில்லா பட்டதாரி 2",
+        "year": 2017,
+        "language": "ta",
+        "tmdb_id": 456017,
+        "poster_path": "/5PcVo8sQ5FwrEE5uXAksUhRG67U.jpg",
+        "score": 3
+      }
+    ]
+  },
+  {
+    "id": "velaiilla-pattadhari-2",
+    "title": "velaiilla pattadhari 2",
+    "year": 2017,
+    "language": "tamil",
+    "format": "movie",
+    "candidates": [
+      {
+        "title": "Velaiyilla Pattathari 2",
+        "original": "வேலையில்லா பட்டதாரி 2",
+        "year": 2017,
+        "language": "ta",
+        "tmdb_id": 456017,
+        "poster_path": "/5PcVo8sQ5FwrEE5uXAksUhRG67U.jpg",
+        "score": 8
+      }
+    ]
+  },
+  {
+    "id": "yevade-subramanyam",
+    "title": "yevade subramanyam",
+    "year": 2015,
+    "language": "telugu",
+    "format": "movie",
+    "candidates": [
+      {
+        "title": "Yavade Subramanyam",
+        "original": "ఎవడే సుబ్రమణ్యం",
+        "year": 2015,
+        "language": "te",
+        "tmdb_id": 332831,
+        "poster_path": "/tyR4gGikluyrYPeHTtkA0UuRIQa.jpg",
+        "score": 8
+      }
+    ]
+  },
+  {
+    "id": "aadujeevitham",
+    "title": "aadujeevitham",
+    "year": 2024,
+    "language": "malayalam",
+    "format": "movie",
+    "candidates": [
+      {
+        "title": "The Goat Life",
+        "original": "ആടുജീവിതം",
+        "year": 2024,
+        "language": "ml",
+        "tmdb_id": 472221,
+        "poster_path": "/l7z3Skv1xLASnUt0whC4IInaXt0.jpg",
+        "score": 8
+      }
+    ]
+  },
+  {
+    "id": "lagaan",
+    "title": "lagaan",
+    "year": 2001,
+    "language": "hindi",
+    "format": "movie",
+    "candidates": [
+      {
+        "title": "Lagaan: Once Upon a Time in India",
+        "original": "लगान",
+        "year": 2001,
+        "language": "hi",
+        "tmdb_id": 19666,
+        "poster_path": "/yNX9lFRAFeNLNRIXdqZK9gYrYKa.jpg",
+        "score": 8
+      },
+      {
+        "title": "Lagaan: The Thrill of Victory",
+        "original": "Lagaan: The Thrill of Victory",
+        "year": 2016,
+        "language": "en",
+        "tmdb_id": 829332,
+        "poster_path": "/jZQvD7w8fsNu8iNU24aNF0TuN7Q.jpg",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "id": "nil-battey-sannata",
+    "title": "nil battey sannata",
+    "year": 2015,
+    "language": "hindi",
+    "format": "movie",
+    "candidates": [
+      {
+        "title": "Nil Battey Sannata",
+        "original": "Nil Battey Sannata",
+        "year": 2016,
+        "language": "hi",
+        "tmdb_id": 361249,
+        "poster_path": "/fvsPtLdIFM4lsjFX5CQ1X6yjzSZ.jpg",
+        "score": 13
+      }
+    ]
+  },
+  {
+    "id": "a-billion-colour-story",
+    "title": "a billion colour story",
+    "year": 2016,
+    "language": "hindi",
+    "format": "movie",
+    "candidates": [
+      {
+        "title": "A Billion Colour Story",
+        "original": "A Billion Colour Story",
+        "year": 2017,
+        "language": "en",
+        "tmdb_id": 413773,
+        "poster_path": "/ha98Em36CtXRWRe5eV2tWH8ahPm.jpg",
+        "score": 10
+      }
+    ]
+  },
+  {
+    "id": "agantuk",
+    "title": "agantuk",
+    "year": 1991,
+    "language": "bengali",
+    "format": "movie",
+    "candidates": [
+      {
+        "title": "Agantuk",
+        "original": "আগন্তুক",
+        "year": 2024,
+        "language": "bn",
+        "tmdb_id": 719968,
+        "poster_path": "/wyuDjHuAI2rqOyCWRyL3TSM8MD.jpg",
+        "score": 13
+      },
+      {
+        "title": "The Stranger",
+        "original": "আগন্তুক",
+        "year": 1991,
+        "language": "bn",
+        "tmdb_id": 41781,
+        "poster_path": "/uNYlRzs8PBGCvJO5O9NO3Hx7L3x.jpg",
+        "score": 8
+      },
+      {
+        "title": "The Stranger",
+        "original": "আগন্তুক",
+        "year": 2023,
+        "language": "bn",
+        "tmdb_id": 1171629,
+        "poster_path": "/owPDRPqKO2eeU0VhXef0oGaMgF6.jpg",
+        "score": 3
+      },
+      {
+        "title": "Strangers",
+        "original": "Agantukayan",
+        "year": 2022,
+        "language": "en",
+        "tmdb_id": 970854,
+        "poster_path": "/45EVv2AwdJwHqCV2fTsVSYax6SU.jpg",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "id": "baipan-bhaari-deva",
+    "title": "baipan bhaari deva",
+    "year": 2023,
+    "language": "marathi",
+    "format": "movie",
+    "candidates": []
+  },
+  {
+    "id": "neyyattinkara-gopante-aaraattu",
+    "title": "neyyattinkara gopante aaraattu",
+    "year": 2022,
+    "language": "malayalam",
+    "format": "movie",
+    "candidates": [
+      {
+        "title": "Aaraattu",
+        "original": "ആറാട്ട്",
+        "year": 2022,
+        "language": "ml",
+        "tmdb_id": 784647,
+        "poster_path": "/qt5zIVjW1ThRhJkSetOFlnySsoW.jpg",
+        "score": 8
+      }
+    ]
+  },
+  {
+    "id": "spirit",
+    "title": "spirit",
+    "year": 2012,
+    "language": "malayalam",
+    "format": "movie",
+    "candidates": [
+      {
+        "title": "Spirit",
+        "original": "Spirit",
+        "year": 2001,
+        "language": "en",
+        "tmdb_id": 72869,
+        "poster_path": "/pGX3jFSXCD5RtI5sPK3WsJpy6J0.jpg",
+        "score": 10
+      },
+      {
+        "title": "Spirit",
+        "original": "స్పిరిట్",
+        "year": 2027,
+        "language": "te",
+        "tmdb_id": 881903,
+        "poster_path": "/5N3e8nCYZdOyEyh1IuQDdkKF9sQ.jpg",
+        "score": 10
+      },
+      {
+        "title": "SPIRIT",
+        "original": "SPIRIT",
+        "year": 2025,
+        "language": "en",
+        "tmdb_id": 1502530,
+        "poster_path": "/uO7agLGhV26eujQyTyJDM03B2FT.jpg",
+        "score": 10
+      },
+      {
+        "title": "Spirit",
+        "original": "Spirit",
+        "year": 2026,
+        "language": "en",
+        "tmdb_id": 1643818,
+        "poster_path": "/5wxcmYiuG8uUsrj51rrrLtTJAJ3.jpg",
+        "score": 10
+      }
+    ]
+  }
+]
