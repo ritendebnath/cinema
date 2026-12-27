@@ -10,4 +10,6 @@ run `node build.mjs`, then open `dist/`. cloudflare does this by itself on every
 
 to use a poster you have permission for, put it in `site/posters/` and set `"p": "/posters/name.jpg"` on that title.
 
+TMDB poster URLs are in site/films.js. Unresolved matches are listed in tmdb-review.json.
+
 made by [@ritendn](https://ritendn.com)
