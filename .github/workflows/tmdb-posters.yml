@@ -1,0 +1,28 @@
+name: Look up TMDB posters
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/tmdb-posters.yml
+permissions:
+  contents: write
+jobs:
+  lookup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Look up posters
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: node scripts/tmdb-match.mjs
+      - name: Save results for review
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch -c tmdb-poster-results
+          git add tmdb-results.json
+          git commit -m 'Add TMDB poster lookup results'
+          git push origin tmdb-poster-results
