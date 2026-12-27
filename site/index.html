@@ -59,7 +59,7 @@ button.poster{transition:transform .18s}button.poster:hover{transform:translateY
 <style>
 .ten{background:#0b0b0d;color:#fff}.ten .lede{color:#c9cbd8}
 .reel{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:26px;padding:8px 0 16px;scrollbar-color:#2a4bff #0b0b0d}
-.reel>div{flex:0 0 clamp(190px,23vw,250px);scroll-snap-align:start}.reel p{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;margin-top:12px;font-size:15px;line-height:1.45;color:#d9dbe6}
+.reel>div{flex:0 0 clamp(142px,14vw,168px);scroll-snap-align:start}.reel p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin-top:3px;font-size:14px;line-height:1.45;color:#d9dbe6}
 .row{display:flex;gap:16px;align-items:end;justify-content:space-between;flex-wrap:wrap}.arrows{display:flex;gap:8px}.arrows button{width:48px;padding:0;font-size:20px}
 </style>
 <section class="ten band"><div class="in"><div class="row"><div><h2>start with these ten</h2><p class="lede">if you only have a few free evenings, begin here. each one is really about building something, and each one is good.</p></div><div class="arrows"><button class="btn" id="prev" aria-label="previous films">←</button><button class="btn" id="next" aria-label="next films">→</button></div></div>
@@ -84,14 +84,15 @@ button.poster{transition:transform .18s}button.poster:hover{transform:translateY
 .chip{min-height:44px;padding:6px 14px;border:1px solid var(--dim);border-radius:4px;background:var(--bg);font-size:15px;white-space:nowrap}.chips .chip{flex:none}.chip small{font-size:13px;color:var(--dim);margin-left:5px}
 .chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}.chip[aria-pressed=true] small{color:#fff}
 .stat{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:22px 0 18px}.stat p{font-weight:600;margin-right:auto}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:30px 20px}
-.card .meta{margin-top:11px;font-size:14px;color:var(--dim);display:flex;justify-content:space-between;gap:8px;align-items:center}
-.card p{font-size:15px;line-height:1.45;margin-top:2px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
-.card .tags{font-size:14px;color:var(--link);margin-top:6px}
-.keep{min-height:44px;border:0;background:none;padding:0 2px;font-size:14px;font-weight:600;color:var(--link);white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(156px,1fr));gap:26px 18px}
+.name{font-size:20px;line-height:1.08;margin-top:10px}.pic{position:relative}
+.card .meta{font-size:14px;color:var(--dim);margin-top:3px}
+.card p{font-size:14px;line-height:1.4;margin-top:3px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card .tags{font-size:13px;color:var(--link);margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.keep{position:absolute;right:6px;top:6px;width:38px;height:38px;border:0;border-radius:50%;background:rgb(11 11 13/.78);color:#fff;font-size:19px;line-height:1;z-index:1}.keep:hover,.keep[aria-pressed=true]{background:var(--blue)}
 .seen .poster{opacity:.45}.none{padding:40px 0;font-size:18px}.more{display:flex;justify-content:center;margin-top:36px}
 @media(max-width:900px){.tools{grid-template-columns:repeat(2,minmax(0,1fr))}.tools label:first-child{grid-column:1/-1}}
-@media(max-width:600px){.chips.t{flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px;margin-right:calc(-1*max(5vw,16px))}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}.card .meta{display:block}.keep{display:block}}
+@media(max-width:600px){.chips.t{flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px;margin-right:calc(-1*max(5vw,16px))}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}}
 </style>
 <section class="lib band" id="library"><div class="in"><h2>the whole library</h2><p class="lede">every movie and series we have, with the most useful ones first. tap a poster to read about it. choose more than one topic to narrow it down.</p>
 <div class="tools">
@@ -189,17 +190,17 @@ const hash=s=>[...s].reduce((a,c)=>(a*31+c.charCodeAt(0))>>>0,7);
 const art=(f,tag='button')=>{const h=hash(f.id),L=f.t.length,v=h%3,box=['0 0 200 200','14 6 172 194','-14 -16 228 216'][v];
  return `<${tag} class="poster p${(f.n+(f.n>>2))%4} ${L>26?'l':L>15?'m':''}" ${tag=='button'?`data-open="${f.id}" aria-label="${esc(f.t)}, ${f.y}"`:''}>${f.p?`<img src="${esc(f.p)}" alt="${esc(f.t)} poster" loading="lazy">`:`<svg viewBox="${box}" aria-hidden="true">${A[f.m]}</svg><b>${esc(f.t)}</b>`}</${tag}>`};
 const yr=f=>f.y+(f.y2?' to '+f.y2:'');
-let S={list:[],seen:[]},V={q:'',lang:'',fmt:'',rel:'',sort:'r',g:[],mine:false,unseen:false},shown=40;
+let S={list:[],seen:[]},V={q:'',lang:'',fmt:'',rel:'',sort:'r',g:[],mine:false,unseen:false},shown=42;
 try{Object.assign(S,JSON.parse(localStorage.woc||'{}'));Object.assign(V,JSON.parse(sessionStorage.wocv||'{}'));if(V.fmt=='film')V.fmt=''}catch{}
 const save=()=>{try{localStorage.woc=JSON.stringify(S);sessionStorage.wocv=JSON.stringify(V)}catch{}};
 const flip=(a,x)=>a.includes(x)?a.splice(a.indexOf(x),1):a.push(x);
-const keep=f=>`<button class="keep" data-keep="${f.id}" aria-pressed="${S.list.includes(f.id)}" aria-label="${S.list.includes(f.id)?'remove':'save'} ${esc(f.t)}">${S.list.includes(f.id)?'✓ saved':'+ my list'}</button>`;
+const keep=f=>`<button class="keep" data-keep="${f.id}" aria-pressed="${S.list.includes(f.id)}" aria-label="save ${esc(f.t)} to my list" title="my list">${S.list.includes(f.id)?'✓':'+'}</button>`;
 
 /* the crowd */
 let c='';for(const [y,r,n,o,col] of [[86,17,17,30,'#0015a0'],[128,23,13,-6,'#04083f'],[176,31,10,44,'#0b0b0d']])for(let i=0;i<n;i++){const x=o+i*(1240/n),k=(i*7+n)%5;c+=`<g fill="${col}"><rect x="${x-r*1.5}" y="${y+r*.75}" width="${r*3}" height="140" rx="${r*.5}"/>${k==3?'':`<ellipse cx="${x}" cy="${y+(k==1?5:0)}" rx="${r*.8}" ry="${r}"/>${k==2?`<circle cx="${x+r*.5}" cy="${y-r}" r="${r*.42}"/>`:''}${k==4?`<path d="M${x-r} ${y}q0-${r*1.5} ${r}-${r*1.4} ${r} 0 ${r} ${r*1.4}z"/>`:''}`}</g>`}
 $('crowd').innerHTML=c;
 $('n0').innerHTML='&nbsp;'+FILMS.length+'&nbsp;';
-$('reel').innerHTML=FILMS.slice(0,10).map(f=>`<div>${art(f)}<p>${esc(f.c)}</p></div>`).join('');
+$('reel').innerHTML=FILMS.slice(0,10).map(f=>`<div>${art(f)}<h3 class="name">${esc(f.t)}</h3><p>${esc(f.c)}</p></div>`).join('');
 $('up').innerHTML=UPCOMING.map(u=>`<li>${esc(u.d)}<h3>${esc(u.t)}</h3><p>${esc(u.c)}</p><p>${esc(u.p)}</p></li>`).join('');
 
 const moment=i=>{$('mot').innerHTML=SITUATIONS.map((s,j)=>`<button role="tab" id="mo${j}" aria-controls="mop" aria-selected="${i==j}" tabindex="${i==j?0:-1}">${esc(s.h)}</button>`).join('');
@@ -222,16 +223,16 @@ const draw=()=>{
  $('count').textContent=L.length==FILMS.length?`all ${L.length} titles`:`${L.length} of ${FILMS.length} titles`;
  $('mine').textContent=`my list (${S.list.length})`;$('navlist').textContent=`my list (${S.list.length})`;
  $('mine').setAttribute('aria-pressed',V.mine);$('unseen').setAttribute('aria-pressed',V.unseen);
- $('grid').innerHTML=L.slice(0,shown).map(f=>`<article class="card ${S.seen.includes(f.id)?'seen':''}">${art(f)}<div class="meta"><span>${yr(f)} · ${f.l}${f.f=='series'?' · series':''}</span>${keep(f)}</div><p>${esc(f.c)}</p><div class="tags">${f.g.slice(0,3).map(g=>T[g]).join(', ')}</div></article>`).join('')||`<p class="none" style="grid-column:1/-1">${V.mine&&!S.list.length?'your list is empty. tap "+ my list" on anything you want to watch later.':'nothing matches all of that. try removing one filter.'}</p>`;
- $('more').hidden=L.length<=shown;$('more').textContent=`show ${Math.min(40,L.length-shown)} more`;save()};
-const set=o=>{Object.assign(V,o);shown=40;draw()};
+ $('grid').innerHTML=L.slice(0,shown).map(f=>`<article class="card ${S.seen.includes(f.id)?'seen':''}"><div class="pic">${art(f)}${keep(f)}</div><h3 class="name">${esc(f.t)}</h3><div class="meta">${f.y} · ${f.l}${f.f=='series'?' · series':''}</div><p>${esc(f.c)}</p><div class="tags">${f.g.slice(0,2).map(g=>T[g]).join(', ')}</div></article>`).join('')||`<p class="none" style="grid-column:1/-1">${V.mine&&!S.list.length?'your list is empty. tap the + on any poster you want to watch later.':'nothing matches all of that. try removing one filter.'}</p>`;
+ $('more').hidden=L.length<=shown;$('more').textContent=`show ${Math.min(42,L.length-shown)} more`;save()};
+const set=o=>{Object.assign(V,o);shown=42;draw()};
 $('q').oninput=e=>set({q:e.target.value.trim()?e.target.value:''});
 for(const i of['lang','fmt','rel','sort'])$(i).onchange=e=>set({[i]:e.target.value});
 $('chips').onclick=e=>{const b=e.target.closest('[data-g]');if(b){flip(V.g,b.dataset.g);set({})}};
 $('mine').onclick=()=>set({mine:!V.mine});$('unseen').onclick=()=>set({unseen:!V.unseen});
 $('clear').onclick=()=>set({q:'',lang:'',fmt:'',rel:'',sort:'r',g:[],mine:false,unseen:false});
 $('navlist').onclick=()=>set({q:'',lang:'',fmt:'',rel:'',g:[],unseen:false,mine:true});
-$('more').onclick=()=>{const n=shown;shown+=40;draw();$('grid').children[n]?.querySelector('button').focus({preventScroll:true})};
+$('more').onclick=()=>{const n=shown;shown+=42;draw();$('grid').children[n]?.querySelector('button').focus({preventScroll:true})};
 
 /* one title: the modal and the full page share the same words */
 const ART='https://claude.ai/artifact/9jiMN3E7crdhXLWxss9jms';
