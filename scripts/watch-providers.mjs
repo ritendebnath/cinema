@@ -2,6 +2,7 @@
 // the data comes from JustWatch, so the site must credit JustWatch in text.
 import fs from 'node:fs';
 import vm from 'node:vm';
+import {tidy, file} from './tidy-watch.mjs';
 const key = process.env.TMDB_API_KEY;
 if (!key) throw new Error('TMDB_API_KEY is required');
 const films = vm.runInNewContext(fs.readFileSync('site/films.js', 'utf8') + ';FILMS');
@@ -40,5 +41,5 @@ for (const f of films) {
 }
 if (Object.keys(watch).length < 50) throw new Error('too few results, keeping the old file');
 const day = new Date().toISOString().slice(0, 10);
-fs.writeFileSync('site/watch.js', `/* where to watch in india. made by scripts/watch-providers.mjs. s: stream, r: rent or buy */\nconst WATCH_DAY=${JSON.stringify(day)};\nconst LOGOS=${JSON.stringify(logos, null, 0)};\nconst WATCH={\n${Object.entries(watch).map(([k, v]) => JSON.stringify(k) + ':' + JSON.stringify(v)).join(',\n')}\n};\n`);
+fs.writeFileSync('site/watch.js', file(day, tidy(watch, logos)));
 console.log(`${Object.keys(watch).length} of ${films.length} titles have a place to watch. not found on TMDB: ${lost.join(', ') || 'none'}`);
