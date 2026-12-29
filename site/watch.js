@@ -1,5 +1,5 @@
 /* where to watch in india. made by scripts/watch-providers.mjs, source: JustWatch, via TMDB */
-const WATCH_DAY="2026-12-27";
+const WATCH_DAY="2026-12-29";
 const SERVICES={"netflix":{"logo":"/gkBLKY6aHLKHmlyUlZW21l6hW4X.png","link":"https://www.netflix.com/search?q="},"zee5":{"logo":"/pfeITyrBqroo4i1L9yuyHOuF8qJ.png","link":"https://www.zee5.com/search?q="},"prime video":{"logo":"/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png","link":"https://www.primevideo.com/search?phrase="},"mx player":{"logo":"/uJkQsecNO1GuxGGpoDCX0TJNroq.png","link":"https://www.primevideo.com/search?phrase="},"sun nxt":{"logo":"/aOdc0phvarGQPIWe9qTZgKMbuJ1.png","link":"https://www.sunnxt.com/search?q="},"sonyliv":{"logo":"/tacvnnbP2lFnnHE20DfwefuVqZe.png","link":"https://www.sonyliv.com/search?q="},"shemaroome":{"logo":"/8vkUbDtnpPPEgeagl7jBbQqitdn.png","link":"https://www.shemaroome.com/search?q="},"jiohotstar":{"logo":"/lTVa4HMlQ1geqGOsbjTCTZlUHvH.png","link":"https://www.hotstar.com/in/explore?search_query="},"manoramamax":{"logo":"/a6M9cCqPQrvutSwdXGfxRMOXgoD.png","link":"https://www.manoramamax.com/search?q="},"epic on":{"logo":"/4TNwbDDl21wwU0hgosCsRdbimN0.png","link":"https://www.google.com/search?q=epic%20on%20"},"nfdc on prime":{"logo":"/4JBxCbI4eBksagA1b9xM1nLb2eE.png","link":"https://www.primevideo.com/search?phrase="},"rent on apple tv":{"logo":"/r2TvTKOnkn3zNco2GsmR1IcvUdK.png","link":"https://tv.apple.com/in/search?term="},"rent on youtube":{"logo":"/azVokk6IrHkDzb0HdxP8Hv2UdRL.png","link":"https://www.youtube.com/results?search_query="},"eros now on apple tv":{"logo":"/7y4VBMHxkGZQ26aEIXGbvSbVR4l.png","link":"https://www.google.com/search?q=eros%20now%20on%20apple%20tv%20"},"ap international south cinema on prime":{"logo":"/wMxQJ3IZOzM9uJi346QR642FLuZ.png","link":"https://www.primevideo.com/search?phrase="}};
 const WATCH={
 "rocket-singh-salesman-of-the-year":["netflix"],
@@ -44,6 +44,7 @@ const WATCH={
 "luv-shuv-tey-chicken-khurana":["prime video","jiohotstar"],
 "made-in-china":["netflix"],
 "made-in-heaven":["prime video","mx player"],
+"made-in-bengaluru":["prime video"],
 "manzil":["jiohotstar"],
 "miss-india":["netflix"],
 "mission-start-ab":["prime video"],
@@ -55,8 +56,10 @@ const WATCH={
 "sharmaji-namkeen":["prime video"],
 "sui-dhaaga-made-in-india":["netflix"],
 "tarla":["zee5"],
+"the-romantics":["netflix"],
 "trishul":["prime video","jiohotstar"],
 "ustad-hotel":["jiohotstar"],
+"varsham":["jiohotstar"],
 "velaikkaran":["jiohotstar","manoramamax"],
 "namak-haraam":["prime video","mx player"],
 "ek-doctor-ki-maut":["epic on","nfdc on prime"],
@@ -74,10 +77,13 @@ const WATCH={
 "cubicles":["sonyliv"],
 "dil-dhadakne-do":["netflix"],
 "elizabeth-ekadashi":["zee5"],
+"farzi":["prime video"],
 "fashion":["prime video","jiohotstar"],
+"gafla":["rent on youtube"],
 "gultoo":["jiohotstar"],
 "half-ca":["mx player"],
 "industry":["mx player"],
+"jamtara-sabka-number-ayega":["netflix"],
 "jomonte-suvisheshangal":["manoramamax"],
 "kaaka-muttai":["jiohotstar"],
 "kavan":["zee5","mx player"],
@@ -105,6 +111,8 @@ const WATCH={
 "the-broken-news":["zee5"],
 "the-disciple":["netflix"],
 "the-railway-men":["netflix"],
+"the-roshans":["netflix"],
+"the-white-tiger":["netflix"],
 "tumhari-sulu":["prime video"],
 "velaiilla-pattadhari":["jiohotstar","sun nxt"],
 "velaiilla-pattadhari-2":["prime video","jiohotstar","sun nxt"],
@@ -113,6 +121,7 @@ const WATCH={
 "yevade-subramanyam":["sun nxt","mx player"],
 "12th-fail":["jiohotstar"],
 "3-idiots":["jiohotstar"],
+"aspirants":["prime video"],
 "gully-boy":["netflix"],
 "hichki":["netflix"],
 "i-am-kalam":["prime video","jiohotstar"],
