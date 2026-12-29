@@ -46,6 +46,7 @@ const WATCH={
 "made-in-heaven":["prime video","mx player"],
 "made-in-bengaluru":["prime video"],
 "manzil":["jiohotstar"],
+"million-dollar-listing-india":["sonyliv"],
 "miss-india":["netflix"],
 "mission-start-ab":["prime video"],
 "mithunam":["jiohotstar"],
